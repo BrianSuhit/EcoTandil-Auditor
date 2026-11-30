@@ -11,8 +11,7 @@ def get_auditor() -> PDTAuditorService:
 def main():
     st.title("🌿 EcoTandil - Auditor")
     st.write(
-        "Audita proyectos según el PDT de Tandil y su enfoque de desarrollo "
-        "sostenible: proteger el ambiente y usar responsablemente los recursos naturales."
+        "Ingresá la descripción de tu proyecto para verificar su viabilidad ambiental y normativa según el PDT de Tandil."
     )
 
     project_description = st.text_area(
