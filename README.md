@@ -1,6 +1,6 @@
 # 🏛️ EcoTandil - Auditor PDT
 
->  **MVP de auditoría y validación rapida de proyectos urbanísticos frente al Plan de Desarrollo Territorial (PDT) de Tandil.**
+>  **Auditoría y validación rápida de proyectos frente al Plan de Desarrollo Territorial (PDT) de Tandil mediante RAG y salidas estructuradas.**
 
 ## Demostración
 
